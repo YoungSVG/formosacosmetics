@@ -1,0 +1,21 @@
+{
+  "name": "@formosa/config",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "files": [
+    "tsconfig",
+    "eslint",
+    "prettier"
+  ],
+  "exports": {
+    "./tsconfig/base": "./tsconfig/tsconfig.base.json",
+    "./eslint/base": "./eslint/index.cjs",
+    "./prettier/base": "./prettier/index.cjs"
+  },
+  "peerDependencies": {
+    "eslint": ">=9",
+    "prettier": ">=3",
+    "typescript": ">=5"
+  }
+}

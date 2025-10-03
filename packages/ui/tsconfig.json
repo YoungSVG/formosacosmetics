@@ -1,0 +1,4 @@
+﻿{
+  "extends": "@formosa/config/tsconfig/base",
+  "include": ["src"]
+}

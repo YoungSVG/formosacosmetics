@@ -1,0 +1,5 @@
+{
+  "extends": "@formosa/config/tsconfig/base",
+  "compilerOptions": { "declaration": true, "emitDeclarationOnly": true, "outDir": "dist" },
+  "include": ["src"]
+}

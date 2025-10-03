@@ -1,0 +1,20 @@
+{
+  "name": "@formosa/ui",
+  "version": "0.1.0",
+  "type": "module",
+  "exports": "./src/index.tsx",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.build.json --noEmit",
+    "lint": "eslint ."
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18"
+  },
+  "devDependencies": {
+    "@formosa/config": "workspace:^",
+    "typescript": "^5.6.3"
+  }
+}

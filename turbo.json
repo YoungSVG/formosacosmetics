@@ -1,0 +1,15 @@
+{
+  "$schema": "https://turbo.build/schema.json",
+  "globalDependencies": ["**/.env*", "packages/types/**"],
+  "tasks": {
+    "build": {
+      "dependsOn": ["^build"],
+      "outputs": [".turbo/**", "dist/**", "build/**", ".next/**"]
+    },
+    "typecheck": { "dependsOn": ["^typecheck"] },
+    "lint": {},
+    "test": { "outputs": [".turbo/**", "coverage/**"] },
+    "dev": { "cache": false, "persistent": true },
+    "clean": { "cache": false }
+  }
+}
